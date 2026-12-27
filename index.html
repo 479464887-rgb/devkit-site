@@ -1,125 +1,255 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="DevKit — 81 free developer tools. 9 Chrome extensions, 71 web tools, 1 VS Code plugin. One-time purchase for lifetime access. No subscriptions.">
-<meta name="theme-color" content="#0d1117">
-<meta property="og:title" content="DevKit — Developer Tools Suite">
-<meta property="og:description" content="81 free developer tools. Chrome extensions, web tools, and VS Code plugins. One-time purchase, lifetime access.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>河图 · 造价 Agent（造价 Agent Harness）</title>
+<meta name="description" content="河图 · 造价 Agent Harness：算量提量、组价报价、成本分析、工程结算一体化。从算量到经营，让每个项目算得清、控得住。">
+<meta name="theme-color" content="#0b0e12">
+<meta property="og:title" content="河图 · 造价 Agent（造价 Agent Harness）">
+<meta property="og:description" content="算量 · 组价 · 成本分析 · 工程结算。从算量到经营，让每个项目算得清、控得住。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://devkit-tools.xyz/">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://devkit-tools.xyz/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠</text></svg>">
-<title>DevKit — Developer Tools Suite</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#0d1117;color:#c9d1d9;min-height:100vh}
-header{background:#161b22;border-bottom:1px solid #30363d;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
-.logo{font-size:20px;font-weight:700;color:#58a6ff}.logo span{color:#f0c040}
-nav a{color:#8b949e;text-decoration:none;margin-left:16px;font-size:13px}
-nav a:hover{color:#c9d1d9}
-.hero{text-align:center;padding:60px 24px 32px}
-.hero h1{font-size:40px;margin-bottom:12px;color:#f0f6fc}
-.hero p{color:#8b949e;font-size:18px;max-width:700px;margin:0 auto}
-.hero .stats{display:flex;justify-content:center;gap:40px;margin-top:28px;flex-wrap:wrap}
-.hero .stat{text-align:center}
-.hero .stat-num{font-size:36px;font-weight:700;color:#58a6ff}
-.hero .stat-label{font-size:13px;color:#8b949e;margin-top:4px}
-.section{max-width:1000px;margin:0 auto;padding:0 24px 48px}
-.section h2{font-size:22px;margin-bottom:20px;color:#f0f6fc}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:16px;transition:border-color 0.2s;text-decoration:none;color:inherit;display:block}
-.card:hover{border-color:#58a6ff}
-.card h3{font-size:14px;margin-bottom:4px;color:#58a6ff}
-.card .emoji{font-size:20px;margin-bottom:6px}
-.card .price{font-size:20px;font-weight:700;color:#f0c040;margin:8px 0}
-.card .price span{font-size:12px;color:#8b949e;font-weight:400}
-.card .desc{font-size:12px;color:#8b949e;line-height:1.5}
-footer{padding:24px;border-top:1px solid #21262d;text-align:center}
-footer a{color:#58a6ff;text-decoration:none;margin:0 12px;font-size:13px}
-footer a:hover{text-decoration:underline}
-::-webkit-scrollbar{width:8px;height:8px}
-::-webkit-scrollbar-track{background:#0d1117}
-::-webkit-scrollbar-thumb{background:#30363d;border-radius:4px}
-::-webkit-scrollbar-thumb:hover{background:#484f58}
-::selection{background:rgba(88,166,255,0.3);color:#fff}
-*:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
-</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0e12'/><text x='50' y='68' font-size='58' font-family='-apple-system,sans-serif' font-weight='700' fill='%232f7cf6' text-anchor='middle'>H</text></svg>">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "DevKit",
-  "description": "81 free developer tools. Chrome extensions, web tools, and VS Code plugins.",
-  "url": "https://devkit-tools.xyz/"
-}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"河图 · 造价 Agent","alternateName":"Hetu 造价 Harness","applicationCategory":"BusinessApplication","operatingSystem":"Windows","description":"算量提量、组价报价、成本分析、工程结算一体化的工程造价经营系统。","url":"https://devkit-tools.xyz/","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
 </script>
+<style>
+:root{--bg:#0b0e12;--panel:#101722;--panel2:#0e141d;--line:#1e2a36;--line2:#26333f;--text:#cfe0f2;--dim:#8aa0b5;--dim2:#5f7387;--blue:#2f7cf6;--blue2:#7cc4ff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue2);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,14,18,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.3px;color:#eaf2fb}
+.mark{width:26px;height:26px;border-radius:7px;background:linear-gradient(150deg,#2f7cf6,#1b4fb0);display:grid;place-items:center;font-size:15px;font-weight:800;color:#fff}
+.brand small{font-size:12px;font-weight:500;color:var(--dim);margin-left:2px}
+nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;min-width:0}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--dim);font-size:13.5px;white-space:nowrap}
+nav a:hover{color:#eaf2fb}
+.nav-dl{padding:7px 14px;border-radius:8px;background:var(--blue);color:#fff!important;font-weight:600}
+.hero{padding:74px 0 54px;background:radial-gradient(900px 380px at 50% -12%,rgba(47,124,246,.22),transparent 70%)}
+.tag{display:inline-block;padding:5px 11px;border:1px solid #22406b;border-radius:999px;color:var(--blue2);font-size:12.5px;background:rgba(47,124,246,.09);margin-bottom:20px}
+h1{font-size:44px;line-height:1.22;letter-spacing:-.5px;color:#f2f7fd}
+h1 em{font-style:normal;color:var(--blue2)}
+.slogan{margin-top:18px;font-size:19px;color:#a9bccf;max-width:660px}
+.lede{margin-top:14px;font-size:14.5px;color:var(--dim);max-width:640px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:10px;background:var(--blue);color:#fff;font-size:15.5px;font-weight:600;box-shadow:0 8px 24px -10px rgba(47,124,246,.9)}
+.btn:hover{background:#3d8bff}
+.btn.ghost{background:transparent;border:1px solid var(--line2);color:#bcd4ea;box-shadow:none;font-weight:500}
+.btn.ghost:hover{border-color:#35506b;color:#eaf2fb}
+.sub-cta{margin-top:12px;font-size:12.5px;color:var(--dim2)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.shead{max-width:660px;margin-bottom:30px}
+.shead h2{font-size:26px;color:#f2f7fd;letter-spacing:-.2px}
+.shead p{margin-top:8px;color:var(--dim);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card:hover{border-color:#2c4a6d}
+.card h3{font-size:16px;color:#eaf2fb;margin-bottom:9px;display:flex;align-items:center;gap:8px}
+.card h3 i{width:22px;height:22px;border-radius:6px;background:rgba(47,124,246,.14);color:var(--blue2);display:grid;place-items:center;font-size:12px;font-style:normal;font-weight:700}
+.card p{font-size:13.5px;color:var(--dim)}
+.card ul{margin-top:10px;padding-left:16px;color:var(--dim2);font-size:12.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;counter-reset:s}
+.step{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:22px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-13px;left:20px;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+.step h3{font-size:15.5px;color:#eaf2fb;margin:8px 0 6px}
+.step p{font-size:13.5px;color:var(--dim)}
+.dl{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.dlbox{background:linear-gradient(160deg,#121c2a,#0e141d);border:1px solid #24405f;border-radius:16px;padding:28px}
+.dlbox .ver{font-size:14px;color:var(--dim)}
+.dlbox .ver b{color:var(--blue2);font-size:15px}
+.dlbox .meta{margin-top:14px;font-size:12.5px;color:var(--dim2);line-height:1.9}
+.req{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.req h3{font-size:15px;color:#eaf2fb;margin-bottom:12px}
+.req dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:13px}
+.req dt{color:var(--dim2)}
+.req dd{color:var(--text)}
+.warn{margin-top:20px;border:1px dashed #4a3a1c;background:rgba(240,192,64,.06);border-radius:12px;padding:14px 16px;font-size:12.8px;color:#d9c08a}
+.warn b{color:#f0c040}
+code{background:#0b1218;border:1px solid var(--line);padding:1px 6px;border-radius:5px;color:var(--blue2);font-size:12.5px}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;background:#080b0f}
+.fgrid{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:flex-start}
+.fnav{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px}
+.fnav a{color:var(--dim)}
+.fnav a:hover{color:#eaf2fb}
+.fnote{font-size:12px;color:var(--dim2);margin-top:16px;line-height:1.9}
+@media(max-width:860px){.dl{grid-template-columns:1fr}}
+@media(max-width:720px){
+  h1{font-size:32px}
+  .hero{padding:48px 0 38px}
+  .slogan{font-size:16.5px}
+  section{padding:40px 0}
+  .hd{height:56px}
+  nav{gap:14px}
+  .brand small{display:none}
+  .btn{width:100%;justify-content:center}
+  .nav-dl{display:none}
+  .dlbox,.req{padding:20px}
+}
+</style>
 </head>
-<body>
+<body data-hetu-version="0.7.20" data-hetu-dl="https://github.com/479464887-rgb/hetu-dl/releases/download/hetu-v{ver}/hetu-setup-{ver}.exe">
 <header>
-  <div class="logo">🛠 <span>Dev</span>Kit</div>
-  <nav>
-    <a href="/hetu/">河图 Hetu</a>
-    <a href="/pricing">Pricing</a>
-    <a href="/tools.html">All Tools</a>
-    <a href="/terms">Terms</a>
-    <a href="/privacy">Privacy</a>
-    <a href="/refund">Refunds</a>
-  </nav>
+  <div class="wrap hd">
+    <div class="brand"><span class="mark">H</span>Hetu <small>河图</small></div>
+    <nav>
+      <a href="#capability">核心能力</a>
+      <a href="#start">三步上手</a>
+      <a href="#download">下载</a>
+      <a href="/tools/">工具</a>
+      <a href="#help">帮助</a>
+      <a class="nav-dl" href="#download">下载客户端</a>
+    </nav>
+  </div>
 </header>
-<div class="hero">
-  <h1>Developer Tools That Just Work</h1>
-  <p>81 free tools for developers. 9 Chrome extensions, 71 web tools, 1 VS Code plugin. One-time purchase to unlock Pro. No subscriptions.</p>
-  <div class="stats">
-    <div class="stat"><div class="stat-num">81</div><div class="stat-label">Total Tools</div></div>
-    <div class="stat"><div class="stat-num">9</div><div class="stat-label">Chrome Extensions</div></div>
-    <div class="stat"><div class="stat-num">71</div><div class="stat-label">Web Tools</div></div>
-    <div class="stat"><div class="stat-num">$9.99</div><div class="stat-label">One-time Purchase</div></div>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="tag">造价 Agent Harness · 内测版</span>
+    <h1>河图 · <em>造价 Harness</em></h1>
+    <p class="slogan">从算量到经营，让每个项目算得清、控得住。</p>
+    <p class="lede">河图不只是一个算量工具。它把算量提量、组价报价、成本分析、工程结算串成一条线，AI 干活、人只确认——项目从开工到结算，每一步的量和钱都有据可查。</p>
+    <div class="cta">
+      <a class="btn js-dl" href="#download">下载 Windows 客户端 · <span class="js-ver">v0.7.20</span></a>
+      <a class="btn ghost" href="#help">使用帮助</a>
+    </div>
+    <p class="sub-cta">Windows 10/11 x64 · 内测版 · 安装包仅用于测试，请勿外传</p>
   </div>
 </div>
 
-<div class="section">
-  <h2>🧩 Chrome Extensions — One-time purchase, lifetime access</h2>
-  <div class="grid">
-    <div class="card"><div class="emoji">✏️</div><h3>AI Pen</h3><div class="price">$19.99<span> lifetime</span></div><div class="desc">AI writing assistant — rewrite, translate, summarize any text.</div></div>
-    <div class="card"><div class="emoji">🍅</div><h3>FocusPulse</h3><div class="price">$9.99<span> lifetime</span></div><div class="desc">Pomodoro timer with deep focus tracking & analytics.</div></div>
-    <div class="card"><div class="emoji">⚡</div><h3>SpeedRead</h3><div class="price">$9.99<span> lifetime</span></div><div class="desc">RSVP speed reading — read 2-5x faster without eye strain.</div></div>
-    <div class="card"><div class="emoji">📋</div><h3>ClipVault</h3><div class="price">$9.99<span> lifetime</span></div><div class="desc">Smart clipboard manager with search, pin, and history.</div></div>
-    <div class="card"><div class="emoji">🦅</div><h3>PriceHawk</h3><div class="price">$19.99<span> lifetime</span></div><div class="desc">Price tracker — monitor products, get drop alerts.</div></div>
-    <div class="card"><div class="emoji">🔍</div><h3>CodeLens AI</h3><div class="price">$19.99<span> lifetime</span></div><div class="desc">AI code analysis for GitHub — understand any repo instantly.</div></div>
-    <div class="card"><div class="emoji">📊</div><h3>Finance Eye</h3><div class="price">$19.99<span> lifetime</span></div><div class="desc">Real-time stock & forex dashboard in your browser.</div></div>
-    <div class="card"><div class="emoji">📑</div><h3>TabFlow</h3><div class="price">Free</div><div class="desc">Tab workspace manager — save, switch, restore instantly.</div></div>
-    <div class="card"><div class="emoji">🎨</div><h3>ColorKit</h3><div class="price">$9.99<span> lifetime</span></div><div class="desc">Professional color tools — palettes, gradients, converters.</div></div>
+<section id="capability">
+  <div class="wrap">
+    <div class="shead">
+      <h2>核心能力：一套系统管住项目的量与钱</h2>
+      <p>按工程造价经营的实际链路组织，不是零散小工具的拼盘。</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3><i>1</i>算量提量</h3>
+        <p>贴图纸就出量，按辽宁 2024 计算规则逐项计算。</p>
+        <ul><li>图纸几何直接量取，不猜、不套材料表</li><li>每个量可追溯到图元与规则条目</li></ul>
+      </div>
+      <div class="card">
+        <h3><i>2</i>组价报价</h3>
+        <p>清单套定额、自动组综合单价，人工材料机械逐项拆开。</p>
+        <ul><li>按各地计价规则组价</li><li>综合单价分析可导出核对</li></ul>
+      </div>
+      <div class="card">
+        <h3><i>3</i>成本分析</h3>
+        <p>目标成本与实际成本、指标对比，一眼看出钱花在哪、偏了多少。</p>
+        <ul><li>分部工程成本占比</li><li>同类项目指标对标</li></ul>
+      </div>
+      <div class="card">
+        <h3><i>4</i>工程结算</h3>
+        <p>过程计量、变更签证、结算对账，全过程留痕。</p>
+        <ul><li>计量台账与结算书联动</li><li>变更前后量价对比</li></ul>
+      </div>
+      <div class="card">
+        <h3><i>5</i>待确认与纠偏</h3>
+        <p>AI 干重活，拿不准的地方集中列成待确认，人只做确认和纠偏。</p>
+        <ul><li>疑点单列，不偷偷猜</li><li>确认即回写，改动有记录</li></ul>
+      </div>
+      <div class="card">
+        <h3><i>6</i>映射库自进化</h3>
+        <p>每次确认都沉淀成映射规则，越用越准。</p>
+        <ul><li>历史项目规则复用</li><li>谁改的、改了什么，留痕可查</li></ul>
+      </div>
+    </div>
   </div>
-</div>
+</section>
 
-<div class="section">
-  <h2>🌐 Web Tools — 71 free online utilities — <a href="/tools.html" style="font-size:14px;font-weight:400;">View All →</a></h2>
-  <div class="grid">
-    <a class="card" href="https://479464887-rgb.github.io/json-toolkit/"><div class="emoji">📋</div><h3>JSON Toolkit</h3><div class="desc">Format, validate & convert JSON data</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/qr-generator/"><div class="emoji">📱</div><h3>QR Generator</h3><div class="desc">Generate QR codes instantly</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/pw-generator/"><div class="emoji">🔐</div><h3>Password Generator</h3><div class="desc">Generate strong, random passwords</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/base64-tool/"><div class="emoji">🔢</div><h3>Base64 Tool</h3><div class="desc">Encode/decode Base64 strings</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/hash-generator/"><div class="emoji">#️⃣</div><h3>Hash Generator</h3><div class="desc">MD5, SHA-1, SHA-256 hashing</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/markdown-preview/"><div class="emoji">📝</div><h3>Markdown Preview</h3><div class="desc">Live Markdown editor & preview</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/image-to-base64/"><div class="emoji">🖼️</div><h3>Image to Base64</h3><div class="desc">Convert images to Base64 data URIs</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/gradient-generator/"><div class="emoji">🌈</div><h3>Gradient Generator</h3><div class="desc">CSS gradient visual builder</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/timezone-converter/"><div class="emoji">🕐</div><h3>Timezone Converter</h3><div class="desc">Convert across 300+ timezones</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/emoji-picker/"><div class="emoji">😀</div><h3>Emoji Picker</h3><div class="desc">Browse, search & copy emojis</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/yaml-to-json/"><div class="emoji">🔄</div><h3>YAML ↔ JSON</h3><div class="desc">Convert between YAML and JSON</div></a>
-    <a class="card" href="https://479464887-rgb.github.io/barcode-generator/"><div class="emoji">📊</div><h3>Barcode Generator</h3><div class="desc">Generate barcodes (CODE-128, EAN-13)</div></a>
+<section id="start">
+  <div class="wrap">
+    <div class="shead">
+      <h2>三步上手</h2>
+      <p>不用先学软件。把活交给它，你验收就行。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>发资料</h3><p>把图纸（DWG / PDF）、清单、合同等资料拖进项目，系统自动识别归档。</p></div>
+      <div class="step"><h3>发指令</h3><p>像跟同事说话一样下指令：「按辽宁 24 规则出雨水管道工程量」，它自己跑。</p></div>
+      <div class="step"><h3>验收</h3><p>看结果与待确认清单，逐条确认或纠偏，导出算量书、组价表、结算书。</p></div>
+    </div>
   </div>
-</div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <div class="shead">
+      <h2>下载 Windows 客户端</h2>
+      <p>当前为内测版本，功能持续迭代；版本号随发布自动更新。</p>
+    </div>
+    <div class="dl">
+      <div class="dlbox">
+        <div class="ver">当前版本 <b class="js-ver">v0.7.20</b>（内测）</div>
+        <a class="btn js-dl" style="margin-top:16px" href="#">下载 河图 Setup <span class="js-ver">v0.7.20</span>.exe</a>
+        <div class="meta">
+          安装包：<span class="js-pkg">hetu-setup-0.7.20.exe</span> · Windows x64<br>
+          系统要求：Windows 10 1809 及以上 / Windows 11<br>
+          默认连本机后端；连服务器见右侧说明
+        </div>
+      </div>
+      <div class="req">
+        <h3>安装说明</h3>
+        <dl>
+          <dt>1</dt><dd>下载后双击安装，一路下一步即可。</dd>
+          <dt>2</dt><dd>SmartScreen 提示「未知发布者」时点「更多信息 → 仍要运行」。</dd>
+          <dt>3</dt><dd>连服务器：在安装目录放 <code>hetu.config.json</code>，内容 <code>{"api":"https://你的地址"}</code>。</dd>
+        </dl>
+        <div class="warn"><b>内测说明：</b>安装包未做代码签名，出现安全提示属正常；仅限内测人员使用，请勿外传或商用。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <div class="shead">
+      <h2>帮助与反馈</h2>
+      <p>内测期间问题优先走反馈入口，附上截图和日志会更快定位。</p>
+    </div>
+    <div class="grid">
+      <div class="card"><h3><i>?</i>安装与启动</h3><p>装不上、启动白屏、连不上后端？先看安装说明第 2、3 条，仍不行请反馈并附日志。</p></div>
+      <div class="card"><h3><i>!</i>结果不对</h3><p>把项目、图纸和期望结果一起发过来，我们会核对计算规则与量取过程，并沉淀成用例。</p></div>
+      <div class="card"><h3><i>→</i>提需求 / 报问题</h3><p><a href="https://github.com/479464887-rgb/hetu-dl/issues" target="_blank" rel="noopener">打开反馈入口</a>，或直接联系对接人。</p></div>
+    </div>
+  </div>
+</section>
 
 <footer>
-  <a href="/pricing">Pricing</a>
-  <a href="/tools.html">All Tools</a>
-  <a href="/terms">Terms of Service</a>
-  <a href="/privacy">Privacy Policy</a>
-  <a href="/refund">Refund Policy</a>
-  <span style="color:#484f58;margin-left:12px">© 2026 DevKit</span>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fnav">
+        <a href="#help">帮助</a>
+        <a href="https://github.com/479464887-rgb/hetu-dl/issues" target="_blank" rel="noopener">反馈</a>
+        <a href="/terms">条款</a>
+        <a href="/privacy">隐私</a>
+        <a href="/tools/">开发者工具</a>
+        <a href="#top">关于</a>
+      </div>
+      <div style="font-size:12.5px;color:var(--dim2)">河图 · 造价 Agent（内测版）</div>
+    </div>
+    <p class="fnote">© 河图 Hetu · 造价 Agent Harness　｜　本页为产品官网，原 DevKit 开发者工具集已迁至 <a href="/tools/">/tools/</a>，旧地址继续可访问。</p>
+  </div>
 </footer>
+
+<script>
+(function(){
+  var d=document.body.dataset,v=d.hetuVersion||"0.7.20",tpl=d.hetuDl||"";
+  var url=tpl.replace(/\{ver\}/g,v);
+  document.querySelectorAll(".js-ver").forEach(function(el){el.textContent="v"+v;});
+  document.querySelectorAll(".js-pkg").forEach(function(el){el.textContent="hetu-setup-"+v+".exe";});
+  document.querySelectorAll(".js-dl").forEach(function(el){
+    el.setAttribute("href",url);
+    if(el.closest(".dlbox")){el.setAttribute("download","");}
+  });
+})();
+</script>
 </body>
 </html>
