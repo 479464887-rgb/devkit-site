@@ -193,20 +193,37 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;background:#080b0f}
     </div>
     <div class="dl">
       <div class="dlbox">
-        <div class="ver">当前版本 <b class="js-ver">v0.7.72</b>（内测）</div>
-        <a class="btn js-dl" style="margin-top:16px" href="#">下载 河图 Setup <span class="js-ver">v0.7.72</span>.exe</a>
-        <div class="mac-dl" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:10px">
-          <a class="btn" style="margin-top:0" href="http://47.105.54.69/dl/hetu-0.7.72-arm64.dmg">下载 macOS（Apple 芯片）arm64</a>
-          <a class="btn" style="margin-top:0" href="http://47.105.54.69/dl/hetu-0.7.72-x64.dmg">下载 macOS（Intel）x64</a>
+        <div class="dltwo" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px">
+          <div class="dlplat" style="background:rgba(255,255,255,.03);border:1px solid #1d2b3a;border-radius:12px;padding:16px">
+            <div style="font-size:13px;color:#8aa0b8;letter-spacing:.5px">WINDOWS · x64</div>
+            <div class="ver" style="margin-top:8px">当前版本 <b class="js-ver">v0.7.72</b>（内测）</div>
+            <a class="btn js-dl" style="margin-top:10px;display:block;text-align:center" href="#">下载 河图 Setup <span class="js-ver">v0.7.72</span>.exe</a>
+            <div style="font-size:12px;color:#8aa0b8;margin-top:8px;line-height:1.7">Windows 10 1809+ / 11<br>SmartScreen「未知发布者」→ 更多信息 → 仍要运行</div>
+          </div>
+          <div class="dlplat" style="background:rgba(255,255,255,.03);border:1px solid #1d2b3a;border-radius:12px;padding:16px">
+            <div style="font-size:13px;color:#8aa0b8;letter-spacing:.5px">MACOS · Apple 芯片 / Intel</div>
+            <div class="mac-dl" style="display:flex;flex-direction:column;gap:8px;margin-top:10px">
+              <a class="btn" style="margin-top:0;display:block;text-align:center" href="http://47.105.54.69/dl/hetu-0.7.72-arm64.dmg">下载 macOS（Apple 芯片）arm64</a>
+              <a class="btn" style="margin-top:0;display:block;text-align:center" href="http://47.105.54.69/dl/hetu-0.7.72-x64.dmg">下载 macOS（Intel）x64</a>
+            </div>
+            <div style="font-size:12px;color:#8aa0b8;margin-top:8px;line-height:1.7">macOS 12+ · 未签名：右键 → 打开，或 系统设置 → 隐私与安全性 → 仍要打开</div>
+          </div>
         </div>
-        <div style="font-size:12px;color:#8aa0b8;margin-top:8px">macOS 版未签名：首次打开请右键 → 打开，或 系统设置 → 隐私与安全性 → 仍要打开</div>
         <div class="meta">
           安装包：<span class="js-pkg">hetu-setup-0.7.72.exe</span> · Windows x64<br>
-          系统要求：Windows 10 1809 及以上 / Windows 11<br>
           默认连本机后端；连服务器见右侧说明
         </div>
       </div>
       <div class="req">
+        <h3>安装说明</h3>
+        <dl>
+          <dt>1</dt><dd><b>Windows</b>：下载后双击安装，一路下一步即可。</dd>
+          <dt>2</dt><dd><b>Windows</b>：SmartScreen 提示「未知发布者」时点「更多信息 → 仍要运行」。</dd>
+          <dt>3</dt><dd><b>macOS</b>：下载 dmg → 打开拖入「应用程序」；首次启动被拦（未签名），右键「打开」或 系统设置 → 隐私与安全性 → 仍要打开。</dd>
+          <dt>4</dt><dd>连服务器：在安装目录放 <code>hetu.config.json</code>，内容 <code>{"api":"https://你的地址"}</code>。</dd>
+        </dl>
+        <div class="warn"><b>内测说明：</b>两端安装包均未做代码签名，出现安全提示属正常；仅限内测人员使用，请勿外传或商用。</div>
+      </div>
         <h3>安装说明</h3>
         <dl>
           <dt>1</dt><dd>下载后双击安装，一路下一步即可。</dd>
